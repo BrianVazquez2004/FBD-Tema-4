@@ -1,0 +1,4 @@
+"producto_id","nombre_producto","precio","categoria_id"
+1,"Laptop Gamer",1200.00,1
+2,"Mouse Óptico",25.00,1
+3,"Libro de SQL",30.00,2
